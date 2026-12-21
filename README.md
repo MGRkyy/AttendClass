@@ -31,4 +31,4 @@ El diagrama de flujo representará el funcionamiento del sistema, desde el ingre
 
 ![Diagrama de flujo](diagrama.png)
 
-t
+tt
