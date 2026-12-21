@@ -1,4 +1,4 @@
-# AttendClass
+# AttendClass:)
 Sistema de Registro de Asistencia Estudiantil
 
 # 1. Contexto del problema
