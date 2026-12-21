@@ -25,7 +25,7 @@ Por esta razón, se propone desarrollar AttendClass, un sistema que permita regi
 - El sistema debe permitir consultar los registros rápidamente.
 - Los datos deben mantenerse protegidos.
 
-# 3. Diagrama de flujo de la aplicación
+# 3. Diagrama de flujo de la aplicación :D
 
 El diagrama de flujo representará el funcionamiento del sistema, desde el ingreso del docente hasta el registro y almacenamiento de la asistencia de los estudiantes.
 
